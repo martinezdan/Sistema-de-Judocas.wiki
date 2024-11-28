@@ -18,8 +18,8 @@ Cenário 01
 
  1. Assegurar que o aluno não esteja cadastrado.
 1.  Executar o teste com dados válidos:
-1.  Inserir os dados do aluno.
-1.  Clicar em "Confirmar cadastro".
+  1.  Inserir os dados do aluno.
+  1.  Clicar em "Confirmar cadastro".
 1.  Verificar se o sistema confirma a filiação e fornece o número de filiado.
 
 Cenário 02
