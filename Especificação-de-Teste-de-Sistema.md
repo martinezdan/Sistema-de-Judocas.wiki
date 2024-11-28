@@ -12,3 +12,29 @@
 | **Dados do Aluno** | Válidos               | Inválidos                                 | Faltando                                      |
 | **Pós-condição**   | Cadastrado            | Erro: dados inválidos, solicita correção  | Erro: faltando dados, solicita preenchimento dos campos obrigatórios |
 
+### Roteiro de Teste
+Cenário 01
+
+    Assegurar que o aluno não esteja cadastrado.
+    Executar o teste com dados válidos:
+        Inserir os dados do aluno.
+        Clicar em "Confirmar cadastro".
+    Verificar se o sistema confirma a filiação e fornece o número de filiado.
+
+Cenário 02
+
+    Assegurar que o aluno não esteja cadastrado.
+    Executar o teste com dados inválidos:
+        Inserir dados inválidos.
+        Clicar em "Confirmar cadastro".
+    Verificar se o sistema exibe uma mensagem de erro solicitando dados válidos.
+
+Cenário 03
+
+    Assegurar que o aluno não esteja cadastrado.
+    Executar o teste com dados incompletos:
+        Inserir dados, omitindo campos obrigatórios.
+        Clicar em "Confirmar cadastro".
+    Verificar se o sistema exibe uma mensagem de erro solicitando preenchimento dos dados obrigatórios.
+
+
