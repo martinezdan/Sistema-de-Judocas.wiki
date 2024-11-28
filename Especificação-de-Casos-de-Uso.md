@@ -1,6 +1,5 @@
-| Campo                           | Descrição                                                                                     |
+| Caso de Uso                       | E1 - Adicionar Aluno                                                                                    |
 |---------------------------------|-----------------------------------------------------------------------------------------------|
-| **Caso de Uso**                 | E1 - Adicionar Aluno                                                                          |
 | **Descrição**                   | Registra dados do aluno no sistema                                                            |
 | **Atores**                      | Primário: Secretário<br>Secundário: Aluno, Professor                                          |
 | **Prioridade**                  | Alta                                                                                         |
@@ -13,9 +12,8 @@
 | **Requisitos não-funcionais**   | E1-1. Usabilidade<br>E1-2. Confiabilidade                                                    |
 
 
-| Campo                           | Descrição                                                                                     |
+| Caso de Uso                     | E2 - Buscar Aluno                                                                                   |
 |---------------------------------|-----------------------------------------------------------------------------------------------|
-| **Caso de Uso**                 | E2 - Buscar Aluno                                                                             |
 | **Descrição**                   | Pesquisa por alunos cadastrados no sistema                                                   |
 | **Atores**                      | Primário: Secretário                                                                          |
 | **Prioridade**                  | Alta                                                                                         |
@@ -27,9 +25,8 @@
 | **Pós-condições**               | *Nenhuma especificada*                                                                       |
 | **Requisitos não-funcionais**   | E1-1. Performance                                                                            |
 
-| Campo                           | Descrição                                                                                     |
+| Caso de Uso                         | E3 - Atualizar Aluno                                                                                     |
 |---------------------------------|-----------------------------------------------------------------------------------------------|
-| **Caso de Uso**                 | E3 - Atualizar Aluno                                                                          |
 | **Descrição**                   | Atualiza os dados pessoais de um aluno previamente cadastrado no sistema                      |
 | **Atores**                      | Primário: Secretário<br>Secundário: Aluno, Professor                                          |
 | **Prioridade**                  | Alta                                                                                         |
@@ -42,9 +39,8 @@
 | **Requisitos não-funcionais**   | E1-1. Usabilidade<br>E1-2. Confiabilidade                                                    |
 
 
-| Campo                           | Descrição                                                                                     |
+| Caso de Uso                          | E4 - Adicionar Professor                                                                                       
 |---------------------------------|-----------------------------------------------------------------------------------------------|
-| **Caso de Uso**                 | E4 - Adicionar Professor                                                                      |
 | **Descrição**                   | Registra um professor no sistema                                                              |
 | **Atores**                      | Primário: Secretário<br>Secundário: Professor                                                |
 | **Prioridade**                  | Alta                                                                                         |
@@ -57,9 +53,8 @@
 | **Requisitos não-funcionais**   | E1-1. Usabilidade<br>E1-2. Confiabilidade                                                    |
 
 
-| Campo                           | Descrição                                                                                     |
+| Caso de Uso                           | E5 - Buscar Professor                                                                                       
 |---------------------------------|-----------------------------------------------------------------------------------------------|
-| **Caso de Uso**                 | E5 - Buscar Professor                                                                         |
 | **Descrição**                   | Pesquisa por professores cadastrados no sistema                                              |
 | **Atores**                      | Primário: Secretário                                                                          |
 | **Prioridade**                  | Alta                                                                                         |
@@ -72,9 +67,8 @@
 | **Requisitos não-funcionais**   | E1-1. Performance                                                                            |
 
 
-| Campo                           | Descrição                                                                                     |
+| Caso de Uso                         | E6 - Atualizar Professor                                                                                    |
 |---------------------------------|-----------------------------------------------------------------------------------------------|
-| **Caso de Uso**                 | E6 - Atualizar Professor                                                                      |
 | **Descrição**                   | Atualiza os dados pessoais de um professor previamente cadastrado no sistema                  |
 | **Atores**                      | Primário: Secretário<br>Secundário: Professor                                                |
 | **Prioridade**                  | Alta                                                                                         |
@@ -87,9 +81,8 @@
 | **Requisitos não-funcionais**   | E1-1. Usabilidade<br>E1-2. Confiabilidade                                                    |
 
 
-| Campo                           | Descrição                                                                                     |
+| Caso de Uso                          | E7 - Adicionar Entidade                                                                                     
 |---------------------------------|-----------------------------------------------------------------------------------------------|
-| **Caso de Uso**                 | E7 - Adicionar Entidade                                                                       |
 | **Descrição**                   | Registra uma Entidade no sistema                                                              |
 | **Atores**                      | Primário: Secretário                                                                          |
 | **Prioridade**                  | Alta                                                                                         |
@@ -102,9 +95,8 @@
 | **Requisitos não-funcionais**   | E1-1. Usabilidade<br>E1-2. Confiabilidade                                                    |
 
 
-| Campo                           | Descrição                                                                                     |
+| Caso de Uso                          | E8 - Buscar Entidade                                                                                      |
 |---------------------------------|-----------------------------------------------------------------------------------------------|
-| **Caso de Uso**                 | E8 - Buscar Entidade                                                                          |
 | **Descrição**                   | Pesquisa por entidades cadastradas no sistema                                                |
 | **Atores**                      | Primário: Secretário                                                                          |
 | **Prioridade**                  | Alta                                                                                         |
@@ -117,9 +109,8 @@
 | **Requisitos não-funcionais**   | E1-1. Performance                                                                            |
 
 
-| Campo                           | Descrição                                                                                     |
+| Caso de Uso                           | E9 - Atualizar Entidade                                                                                      
 |---------------------------------|-----------------------------------------------------------------------------------------------|
-| **Caso de Uso**                 | E9 - Atualizar Entidade                                                                       |
 | **Descrição**                   | Atualiza os dados de uma Entidade previamente cadastrada no sistema.                          |
 | **Atores**                      | Primário: Secretário                                                                          |
 | **Prioridade**                  | Alta                                                                                         |
