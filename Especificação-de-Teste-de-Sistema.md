@@ -13,6 +13,7 @@
 | **Pós-condição**   | Cadastrado            | Erro: dados inválidos, solicita correção  | Erro: faltando dados, solicita preenchimento dos campos obrigatórios |
 
 ### Roteiro de Teste
+
 Cenário 01
 
     Assegurar que o aluno não esteja cadastrado.
