@@ -195,4 +195,229 @@
 
 ---
 
-Continua em outro comentário devido ao limite de caracteres. **Parte 2 em breve!**
+## CSU | E5 - Buscar Professor
+
+### Tabela de Cenário
+
+| Cenários    | Sequência                           |
+|-------------|-------------------------------------|
+| Cenário 01  | Fluxo Principal                    |
+| Cenário 02  | Fluxo Principal + Fluxo Alternativo 4.a |
+
+### Tabela de Decisão
+
+| Tabela de Decisão | Cenário 01             | Cenário 02                                     |
+|--------------------|------------------------|-----------------------------------------------|
+| **Dados do Professor** | Encontrado            | Não encontrado                                |
+| **Pós-condição**   | Exibe dados do professor  | Erro: professor não encontrado, solicita nova pesquisa |
+
+### Roteiro de Teste
+
+**Cenário 01**
+
+1. Assegurar que o professor está cadastrado.
+2. Executar o teste de busca com dados válidos:
+   - Inserir dados do professor.
+   - Clicar em "Buscar".
+3. Verificar se o sistema exibe a lista de possíveis professores.
+
+**Cenário 02**
+
+1. Buscar um professor inexistente.
+2. Executar o teste de busca:
+   - Inserir dados de um professor não cadastrado.
+   - Clicar em "Buscar".
+3. Verificar se o sistema informa que o professor não foi encontrado.
+
+---
+
+## CSU | E6 – Atualizar Professor
+
+### Tabela de Cenário
+
+| Cenários    | Sequência                           |
+|-------------|-------------------------------------|
+| Cenário 01  | Fluxo Principal                    |
+| Cenário 02  | Fluxo Principal + Fluxo Alternativo 3.a |
+| Cenário 03  | Fluxo Principal + Fluxo Alternativo 6.a |
+| Cenário 04  | Fluxo Principal + Fluxo Alternativo 6.b |
+
+### Tabela de Decisão
+
+| Tabela de Decisão | Cenário 01             | Cenário 02                   | Cenário 03                                | Cenário 04                                     |
+|--------------------|------------------------|-------------------------------|-------------------------------------------|-----------------------------------------------|
+| **Dados do Professor** | Localizado e válidos  | Não localizado               | Inválidos                                 | Faltando                                      |
+| **Pós-condição**   | Atualização confirmada| Erro: professor não encontrado| Erro: dados inválidos, solicita correção  | Erro: faltando dados, solicita preenchimento obrigatório |
+
+### Roteiro de Teste
+
+**Cenário 01**
+
+1. Assegurar que o professor está cadastrado.
+2. Executar o teste de atualização:
+   - Inserir número de registro do professor.
+   - Inserir novos dados válidos.
+   - Clicar em "Atualizar Dados".
+3. Verificar se o sistema confirma a atualização.
+
+**Cenário 02**
+
+1. Assegurar que o professor está cadastrado.
+2. Executar o teste de consulta:
+   - Clicar em "Procurar Professor".
+   - Inserir informações conhecidas sobre o professor.
+   - Clicar em "Buscar".
+3. Verificar se o sistema retorna uma lista com os possíveis professores.
+
+**Cenário 03**
+
+1. Assegurar que o professor está cadastrado.
+2. Executar o teste de atualização com dados inválidos:
+   - Inserir número de registro do professor.
+   - Inserir dados inválidos.
+   - Clicar em "Atualizar Dados".
+3. Verificar se o sistema exibe uma mensagem de erro solicitando correção dos dados.
+
+**Cenário 04**
+
+1. Assegurar que o professor está cadastrado.
+2. Executar o teste de atualização com dados faltantes:
+   - Inserir número de registro do professor.
+   - Omitir dados obrigatórios.
+   - Clicar em "Atualizar Dados".
+3. Verificar se o sistema exibe uma mensagem de erro solicitando preenchimento dos dados obrigatórios.
+
+---
+
+## CSU | E7 - Adicionar Entidade
+
+### Tabela de Cenário
+
+| Cenários    | Sequência                           |
+|-------------|-------------------------------------|
+| Cenário 01  | Fluxo Principal                    |
+| Cenário 02  | Fluxo Principal + Fluxo Alternativo 5.a |
+| Cenário 03  | Fluxo Principal + Fluxo Alternativo 5.b |
+
+### Tabela de Decisão
+
+| Tabela de Decisão | Cenário 01             | Cenário 02                   | Cenário 03                                |
+|--------------------|------------------------|-------------------------------|-------------------------------------------|
+| **Dados da Entidade** | Válidos               | Inválidos                    | Faltando                                  |
+| **Pós-condição**   | Entidade cadastrada    | Erro: dados inválidos, solicita correção  | Erro: faltando dados, solicita preenchimento obrigatório |
+
+### Roteiro de Teste
+
+**Cenário 01**
+
+1. Assegurar que a entidade não esteja cadastrada.
+2. Executar o teste com dados válidos:
+   - Inserir os dados da entidade.
+   - Clicar em "Confirmar cadastro".
+3. Verificar se o sistema confirma o cadastro da entidade.
+
+**Cenário 02**
+
+1. Executar o teste com dados inválidos:
+   - Inserir dados inválidos.
+   - Clicar em "Confirmar cadastro".
+2. Verificar se o sistema exibe uma mensagem de erro solicitando dados válidos.
+
+**Cenário 03**
+
+1. Executar o teste com dados faltantes:
+   - Inserir dados incompletos.
+   - Clicar em "Confirmar cadastro".
+2. Verificar se o sistema exibe uma mensagem de erro solicitando preenchimento dos campos obrigatórios.
+
+---
+
+## CSU | E8 - Buscar Entidade
+
+### Tabela de Cenário
+
+| Cenários    | Sequência                           |
+|-------------|-------------------------------------|
+| Cenário 01  | Fluxo Principal                    |
+| Cenário 02  | Fluxo Principal + Fluxo Alternativo 4.a |
+
+### Tabela de Decisão
+
+| Tabela de Decisão | Cenário 01             | Cenário 02                                     |
+|--------------------|------------------------|-----------------------------------------------|
+| **Dados da Entidade** | Encontrada            | Não encontrada                                |
+| **Pós-condição**   | Exibe dados da entidade  | Erro: entidade não encontrada, solicita nova pesquisa |
+
+### Roteiro de Teste
+
+**Cenário 01**
+
+1. Assegurar que a entidade está cadastrada.
+2. Executar o teste de busca com dados válidos:
+   - Inserir dados da entidade.
+   - Clicar em "Buscar".
+3. Verificar se o sistema exibe a lista de possíveis entidades.
+
+**Cenário 02**
+
+1. Buscar uma entidade inexistente.
+2. Executar o teste de busca:
+   - Inserir dados de uma entidade não cadastrada.
+   - Clicar em "Buscar".
+3. Verificar se o sistema informa que a entidade não foi encontrada.
+
+---
+
+## CSU | E9 - Atualizar Entidade
+
+### Tabela de Cenário
+
+| Cenários    | Sequência                           |
+|-------------|-------------------------------------|
+| Cenário 01  | Fluxo Principal                    |
+| Cenário 02  | Fluxo Principal + Fluxo Alternativo 3.a |
+| Cenário 03  | Fluxo Principal + Fluxo Alternativo 6.a |
+| Cenário 04  | Fluxo Principal + Fluxo Alternativo 6.b |
+
+### Tabela de Decisão
+
+| Tabela de Decisão | Cenário 01             | Cenário 02                   | Cenário 03                                | Cenário 04                                     |
+|--------------------|------------------------|-------------------------------|-------------------------------------------|-----------------------------------------------|
+| **Dados da Entidade** | Localizada e válidos  | Não localizada               | Inválidos                                 | Faltando                                      |
+| **Pós-condição**   | Atualização confirmada| Erro: entidade não encontrada| Erro: dados inválidos, solicita correção  | Erro: faltando dados, solicita preenchimento obrigatório |
+
+### Roteiro de Teste
+
+**Cenário 01**
+
+1. Assegurar que a entidade está cadastrada.
+2. Executar o teste de atualização:
+   - Inserir número de registro da entidade.
+   - Inserir novos dados válidos.
+   - Clicar em "Atualizar Dados".
+3. Verificar se o sistema confirma a atualização.
+
+**Cenário 02**
+
+1. Executar o teste de consulta:
+   - Clicar em "Procurar Entidade".
+   - Inserir informações conhecidas sobre a entidade.
+   - Clicar em "Buscar".
+2. Verificar se o sistema retorna uma lista com possíveis entidades.
+
+**Cenário 03**
+
+1. Executar o teste de atualização com dados inválidos:
+   - Inserir número de registro da entidade.
+   - Inserir dados inválidos.
+   - Clicar em "Atualizar Dados".
+2. Verificar se o sistema exibe uma mensagem de erro solicitando correção dos dados.
+
+**Cenário 04**
+
+1. Executar o teste de atualização com dados faltantes:
+   - Inserir número de registro da entidade.
+   - Omitir dados obrigatórios.
+   - Clicar em "Atualizar Dados".
+2. Verificar se o sistema exibe uma mensagem de erro solicitando preenchimento dos dados obrigatórios.
+
